@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Sandra Spencer CPA PLLC — Syracuse, NY | Built by Zaffre -->
+
+    <title>Sandra Spencer CPA PLLC | Syracuse CPA | Tax &amp; Accounting Since 1984</title>
+    <meta name="description" content="Trusted Syracuse CPA firm since 1984. BBB A+ rated. Expert tax preparation, forensic accounting, bookkeeping, and business consulting. Call (315) 445-0640.">
+
+    <style>
+        /* ==================== RESET & VARIABLES ==================== */
+        :root {
+            --primary: #1a365d;
+            --primary-light: #2d5986;
+            --primary-dark: #0f2440;
+            --gold: #b8860b;
+            --gold-light: #d4a855;
+            --text: #1e293b;
+            --text-light: #64748b;
+            --text-lighter: #94a3b8;
+            --bg: #ffffff;
+            --bg-light: #f8fafc;
+            --bg-section: #f1f5f9;
+            --border: #e2e8f0;
+            --border-light: #f1f5f9;
+            --shadow: 0 1px 3px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+            --shadow-lg: 0 8px 30px rgba(0,0,0,0.1);
+            --radius: 8px;
+            --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            --max-w: 1140px;
+        }
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--font);
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--bg);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        img { max-width: 100%; height: auto; display: block; }
+        a { color: inherit; text-decoration: none; }
+
+        .img-cover {
+            position: relative;
+            overflow: hidden;
+        }
+        .img-cover img {
+            transform: scale(1.06);
+            transform-origin: top left;
+        }
+        .img-cover::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            pointer-events: none;
+            z-index: 2;
+        }
+        .wm-dark::after {
+            background: radial-gradient(ellipse at bottom right, rgba(0,0,0,0.5) 0%, transparent 70%);
+        }
+        .wm-light::after {
+            background: radial-gradient(ellipse at bottom right, var(--bg-light) 0%, transparent 70%);
+        }
+
+        .container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+
+        /* ==================== ZAFFRE DEMO BANNER ==================== */
+        .demo-banner {
+            background: var(--primary-dark);
+            color: rgba(255,255,255,0.85);
+            text-align: center;
+            padding: 10px 24px;
+            font-size: 13px;
+            letter-spacing: 0.01em;
+        }
+        .demo-banner strong { color: #fff; }
+        .demo-banner a {
+            color: var(--gold-light);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+            font-weight: 600;
+        }
+        .demo-banner a:hover { color: #fff; }
+
+        /* ==================== HEADER / NAV ==================== */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255,255,255,0.98);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border);
+            transition: box-shadow 0.3s ease;
+        }
+        .header.scrolled { box-shadow: var(--shadow-md); }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 24px;
+            max-width: var(--max-w);
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: -0.02em;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+        .nav-links a {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-light);
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--primary); }
+
+        .header-cta {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .header-phone {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+        .header-phone svg { margin-right: 4px; vertical-align: -2px; }
+
+        /* ==================== BUTTONS ==================== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-family: var(--font);
+            font-weight: 600;
+            font-size: 15px;
+            padding: 12px 28px;
+            border-radius: 6px;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            line-height: 1.4;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+        }
+        .btn-primary:hover {
+            background: var(--primary-light);
+            border-color: var(--primary-light);
+            box-shadow: 0 4px 12px rgba(26,54,93,0.25);
+        }
+        .btn-outline-white {
+            background: transparent;
+            color: #fff;
+            border-color: rgba(255,255,255,0.35);
+        }
+        .btn-outline-white:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: rgba(255,255,255,0.6);
+        }
+        .btn-gold {
+            background: var(--gold);
+            color: #fff;
+            border-color: var(--gold);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            border-color: var(--gold-light);
+            box-shadow: 0 4px 12px rgba(184,134,11,0.3);
+        }
+        .btn-sm { padding: 10px 20px; font-size: 14px; }
+
+        /* ==================== HERO ==================== */
+        .hero {
+            position: relative;
+            background: var(--primary-dark);
+            padding: 100px 0 80px;
+            overflow: hidden;
+            min-height: 560px;
+            display: flex;
+            align-items: center;
+        }
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('images/Modern Office at Dusk.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.45;
+        }
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                135deg,
+                rgba(15,36,64,0.88) 0%,
+                rgba(26,54,93,0.75) 40%,
+                rgba(26,54,93,0.55) 70%,
+                rgba(26,54,93,0.4) 100%
+            );
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 640px;
+        }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 16px;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 50px;
+            margin-bottom: 32px;
+        }
+        .hero-badge-dot {
+            width: 6px;
+            height: 6px;
+            background: var(--gold);
+            border-radius: 50%;
+        }
+        .hero-badge span {
+            color: rgba(255,255,255,0.8);
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+        }
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            color: #fff;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            letter-spacing: -0.02em;
+        }
+        .hero p {
+            font-size: 18px;
+            color: rgba(255,255,255,0.7);
+            line-height: 1.7;
+            margin-bottom: 40px;
+            max-width: 520px;
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* ==================== STATS BAR ==================== */
+        .stats-bar {
+            position: relative;
+            z-index: 10;
+            margin-top: -48px;
+            margin-bottom: 40px;
+        }
+        .stats-inner {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border: 1px solid var(--border);
+        }
+        .stat-item {
+            padding: 28px 24px;
+            text-align: center;
+            border-right: 1px solid var(--border);
+        }
+        .stat-item:last-child { border-right: none; }
+        .stat-number {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+        .stat-label {
+            font-size: 13px;
+            color: var(--text-light);
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        /* ==================== SECTION BASICS ==================== */
+        .section { padding: 80px 0; }
+        .section-alt { background: var(--bg-light); }
+        .section-dark {
+            background: var(--primary-dark);
+            color: #fff;
+        }
+
+        .section-header {
+            margin-bottom: 56px;
+        }
+        .section-label {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--primary-light);
+            margin-bottom: 12px;
+        }
+        .section-title {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--text);
+            line-height: 1.2;
+            letter-spacing: -0.01em;
+            margin-bottom: 12px;
+        }
+        .section-dark .section-label { color: var(--gold-light); }
+        .section-dark .section-title { color: #fff; }
+        .section-divider {
+            width: 48px;
+            height: 3px;
+            background: var(--gold);
+            border-radius: 2px;
+        }
+        .section-subtitle {
+            font-size: 17px;
+            color: var(--text-light);
+            max-width: 520px;
+            line-height: 1.65;
+            margin-top: 16px;
+        }
+        .section-dark .section-subtitle { color: rgba(255,255,255,0.6); }
+
+        /* ==================== SERVICE CARDS ==================== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .service-card {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 36px 28px 32px;
+            transition: box-shadow 0.25s ease, transform 0.25s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--primary-light));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s ease;
+        }
+        .service-card:hover::before { transform: scaleX(1); }
+        .service-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+        .service-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 12px;
+            background: var(--bg-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            transition: background 0.25s ease;
+        }
+        .service-icon svg {
+            color: var(--primary);
+            transition: color 0.25s ease;
+        }
+        .service-card:hover .service-icon {
+            background: var(--primary);
+        }
+        .service-card:hover .service-icon svg {
+            color: #fff;
+        }
+        .service-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 10px;
+        }
+        .service-card p {
+            font-size: 15px;
+            color: var(--text-light);
+            line-height: 1.65;
+        }
+
+        /* ==================== INDUSTRY TAGS ==================== */
+        .industry-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 24px;
+        }
+        .industry-tag {
+            display: inline-block;
+            padding: 8px 20px;
+            background: var(--bg-light);
+            border: 1px solid var(--border);
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text);
+        }
+
+        /* ==================== IMAGE BAND ==================== */
+        .image-band {
+            position: relative;
+            height: 320px;
+            overflow: hidden;
+        }
+        .image-band img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 40%;
+            transform: scale(1.06);
+            transform-origin: top left;
+        }
+        .image-band-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(15,36,64,0.6) 0%, rgba(26,54,93,0.35) 100%);
+            z-index: 1;
+        }
+        .image-band-content {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2;
+            text-align: center;
+            padding: 0 24px;
+        }
+        .image-band-content h3 {
+            font-size: 28px;
+            font-weight: 800;
+            color: #fff;
+            letter-spacing: -0.01em;
+        }
+        .image-band-content p {
+            font-size: 16px;
+            color: rgba(255,255,255,0.75);
+            margin-top: 8px;
+        }
+        @media (max-width: 768px) {
+            .image-band { height: 220px; }
+            .image-band-content h3 { font-size: 22px; }
+        }
+
+        /* ==================== ABOUT SECTION ==================== */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+        }
+        .about-text p {
+            font-size: 16px;
+            color: var(--text-light);
+            line-height: 1.75;
+            margin-bottom: 16px;
+        }
+        .about-image {
+            border-radius: var(--radius);
+            overflow: hidden;
+            height: 420px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+        }
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* ==================== TEAM ==================== */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .team-card {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            transition: box-shadow 0.2s ease;
+        }
+        .team-card:hover { box-shadow: var(--shadow-md); }
+        .team-photo {
+            height: 240px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .team-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            inset: 0;
+        }
+        .team-initials {
+            font-size: 48px;
+            font-weight: 700;
+            color: rgba(255,255,255,0.2);
+        }
+        .team-info { padding: 24px; }
+        .team-info h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 2px;
+        }
+        .team-info .team-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary-light);
+            margin-bottom: 12px;
+        }
+        .team-info p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* ==================== HOW IT WORKS ==================== */
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+            position: relative;
+        }
+        .process-grid::before {
+            content: '';
+            position: absolute;
+            top: 36px;
+            left: calc(12.5% + 24px);
+            right: calc(12.5% + 24px);
+            height: 2px;
+            background: var(--border);
+            z-index: 0;
+        }
+        .process-step {
+            text-align: center;
+            padding: 0 16px;
+            position: relative;
+            z-index: 1;
+        }
+        .process-number {
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            background: #fff;
+            border: 2px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            transition: all 0.3s ease;
+        }
+        .process-number svg {
+            color: var(--primary);
+        }
+        .process-step:hover .process-number {
+            background: var(--primary);
+            border-color: var(--primary);
+            box-shadow: 0 4px 16px rgba(26,54,93,0.25);
+        }
+        .process-step:hover .process-number svg {
+            color: #fff;
+        }
+        .process-step h4 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+        .process-step p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+        @media (max-width: 768px) {
+            .process-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 40px 0;
+            }
+            .process-grid::before { display: none; }
+        }
+
+        /* ==================== CTA SECTION ==================== */
+        .cta-section {
+            background: var(--primary);
+            position: relative;
+            overflow: hidden;
+            padding: 72px 0;
+        }
+        .cta-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('images/Financial Charts Moody.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.15;
+        }
+        .cta-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(26,54,93,0.92), rgba(15,36,64,0.95));
+        }
+        .cta-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+        .cta-content h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 16px;
+            letter-spacing: -0.01em;
+        }
+        .cta-content p {
+            font-size: 18px;
+            color: rgba(255,255,255,0.65);
+            margin-bottom: 32px;
+            max-width: 480px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* ==================== TESTIMONIALS ==================== */
+        .testimonials-section {
+            position: relative;
+            overflow: hidden;
+        }
+        .testimonials-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('images/Financial Documents Close-Up.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.08;
+        }
+        .testimonials-section > .container {
+            position: relative;
+            z-index: 2;
+        }
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .testimonial-card {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: var(--radius);
+            padding: 28px;
+        }
+        .testimonial-quote {
+            font-size: 28px;
+            color: var(--gold);
+            line-height: 1;
+            margin-bottom: 12px;
+        }
+        .testimonial-card p {
+            font-size: 15px;
+            color: rgba(255,255,255,0.75);
+            line-height: 1.65;
+            margin-bottom: 20px;
+        }
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .testimonial-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--primary-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .testimonial-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #fff;
+        }
+        .testimonial-role {
+            font-size: 13px;
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* ==================== CONTACT ==================== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+        }
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .contact-icon {
+            width: 44px;
+            height: 44px;
+            background: var(--bg-light);
+            border-radius: var(--radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .contact-icon svg { color: var(--primary); }
+        .contact-label {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 2px;
+        }
+        .contact-value {
+            font-size: 15px;
+            color: var(--text-light);
+        }
+        .contact-value a {
+            color: var(--primary-light);
+            font-weight: 500;
+        }
+        .contact-value a:hover { text-decoration: underline; }
+
+        .contact-form {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 36px;
+        }
+        .contact-form h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 4px;
+        }
+        .contact-form .form-subtitle {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-bottom: 24px;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        .form-group { margin-bottom: 12px; }
+        .form-input {
+            width: 100%;
+            padding: 12px 16px;
+            background: var(--bg-light);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-family: var(--font);
+            font-size: 15px;
+            color: var(--text);
+            transition: border-color 0.2s, box-shadow 0.2s;
+            outline: none;
+        }
+        .form-input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(26,54,93,0.08);
+            background: #fff;
+        }
+        .form-input::placeholder { color: var(--text-lighter); }
+        textarea.form-input { resize: none; min-height: 100px; }
+
+        /* ==================== FOOTER ==================== */
+        .footer {
+            background: #0f172a;
+            color: rgba(255,255,255,0.65);
+            padding: 64px 0 32px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+        .footer-brand {
+            font-size: 20px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 12px;
+        }
+        .footer-desc {
+            font-size: 14px;
+            line-height: 1.65;
+            max-width: 300px;
+        }
+        .footer-heading {
+            font-size: 13px;
+            font-weight: 700;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 16px;
+        }
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .footer-links a {
+            font-size: 14px;
+            color: rgba(255,255,255,0.6);
+            transition: color 0.2s;
+        }
+        .footer-links a:hover { color: #fff; }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+        }
+        .footer-bottom a { color: rgba(255,255,255,0.4); }
+        .footer-bottom a:hover { color: rgba(255,255,255,0.7); }
+
+        /* ==================== MOBILE ==================== */
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+        .mobile-menu {
+            display: none;
+            padding: 16px 24px 24px;
+            border-top: 1px solid var(--border);
+            background: #fff;
+        }
+        .mobile-menu.open { display: block; }
+        .mobile-menu a {
+            display: block;
+            padding: 12px 0;
+            font-size: 16px;
+            font-weight: 500;
+            color: var(--text);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .mobile-menu a:last-child { border-bottom: none; }
+        .mobile-menu .btn {
+            width: 100%;
+            margin-top: 16px;
+            text-align: center;
+        }
+
+        /* ==================== RESPONSIVE ==================== */
+        @media (max-width: 1024px) {
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+            .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .header-phone { display: none; }
+            .mobile-toggle { display: block; }
+
+            .hero { padding: 72px 0 60px; min-height: auto; }
+            .hero h1 { font-size: 32px; }
+            .hero p { font-size: 16px; }
+            .hero-buttons { flex-direction: column; }
+            .hero-buttons .btn { width: 100%; text-align: center; }
+
+            .stats-inner { grid-template-columns: repeat(2, 1fr); }
+            .stat-item:nth-child(2) { border-right: none; }
+            .stat-item:nth-child(1),
+            .stat-item:nth-child(2) { border-bottom: 1px solid var(--border); }
+
+            .section { padding: 56px 0; }
+            .section-title { font-size: 28px; }
+            .section-header { margin-bottom: 36px; }
+
+            .services-grid { grid-template-columns: 1fr; }
+            .about-grid { grid-template-columns: 1fr; gap: 32px; }
+            .about-image { height: 280px; }
+            .team-grid { grid-template-columns: 1fr; max-width: 400px; }
+            .testimonials-grid { grid-template-columns: 1fr; }
+            .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+            .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+            .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+
+            .cta-content h2 { font-size: 28px; }
+            .form-row { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== DEMO BANNER ==================== -->
+    <div class="demo-banner">
+        This is a website concept designed for <strong>Sandra Spencer CPA PLLC</strong> by Zaffre.
+        This takes 1 week to build.
+        <a href="mailto:zaffrestudios@gmail.com">Interested? Let's talk &rarr;</a>
+    </div>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#" class="logo">Sandra Spencer CPA</a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#team">Team</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="tel:3154450640" class="header-phone">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                    (315) 445-0640
+                </a>
+                <a href="#contact" class="btn btn-primary btn-sm">Get Started</a>
+            </div>
+
+            <button class="mobile-toggle" id="menuToggle" aria-label="Menu">
+                <svg width="24" height="24" fill="none" stroke="var(--text)" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#team">Team</a>
+            <a href="#contact">Contact</a>
+            <a href="tel:3154450640" class="btn btn-primary">Call (315) 445-0640</a>
+        </div>
+    </header>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <div class="hero-badge-dot"></div>
+                    <span>Serving Syracuse since 1984</span>
+                </div>
+
+                <h1>You've Got Enough on Your Plate. Let Us Handle the Numbers.</h1>
+
+                <p>For over 40 years, Sandra Spencer CPA has helped Syracuse businesses and individuals with taxes, accounting, forensic investigations, and financial planning &mdash; with the kind of personal attention big firms can't offer.</p>
+
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-gold">
+                        Schedule a Consultation
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="tel:3154450640" class="btn btn-outline-white">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                        Call (315) 445-0640
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STATS BAR ==================== -->
+    <div class="stats-bar">
+        <div class="container">
+            <div class="stats-inner">
+                <div class="stat-item">
+                    <div class="stat-number">41+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Team Members</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" style="color: var(--gold);">A+</div>
+                    <div class="stat-label">BBB Rating</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" style="font-size:22px;">Forensic CPA</div>
+                    <div class="stat-label">Fraud Investigations</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">What We Do</div>
+                <h2 class="section-title">Full-Service Accounting &amp; Beyond</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">From everyday tax prep to forensic investigations, we handle the full spectrum of financial services &mdash; so you have one firm you can trust with everything.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+                    </div>
+                    <h3>Individual Tax Preparation</h3>
+                    <p>Comprehensive federal, state, and local tax filing for individuals and families. We maximize your deductions and make sure your return is accurate, every time.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                    </div>
+                    <h3>Business Tax &amp; Consulting</h3>
+                    <p>Tax planning and preparation for partnerships, corporations, and LLCs. We guide you from startup to growth with strategies that reduce your burden and maximize cash flow.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                    </div>
+                    <h3>Forensic Accounting</h3>
+                    <p>Financial investigations, fraud detection, and expert witness testimony. Our forensic team analyzes and summarizes complex financial data for legal proceedings and dispute resolution.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                    </div>
+                    <h3>Bookkeeping &amp; Payroll</h3>
+                    <p>Clean, up-to-date financial records and reliable payroll processing. We handle the day-to-day accounting so you always know exactly where your business stands.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+                    </div>
+                    <h3>Business Valuation</h3>
+                    <p>Professional valuations for buying, selling, merging, or litigation purposes. We assess the true worth of your business with thorough, defensible methodology.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <h3>Estate &amp; Trust Services</h3>
+                    <p>Expert planning and preparation for estates and trusts. We protect your assets, minimize your family's tax exposure, and make sure your wishes are carried out properly.</p>
+                </div>
+            </div>
+
+            <!-- Industry Tags -->
+            <div style="margin-top: 48px; text-align: center;">
+                <div class="section-label">Industries We Serve</div>
+                <div class="industry-tags" style="justify-content: center; margin-top: 16px;">
+                    <span class="industry-tag">Healthcare</span>
+                    <span class="industry-tag">Construction</span>
+                    <span class="industry-tag">Real Estate</span>
+                    <span class="industry-tag">Law Firms</span>
+                    <span class="industry-tag">Small Business</span>
+                    <span class="industry-tag">Nonprofits</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== IMAGE BAND ==================== -->
+    <div class="image-band img-cover wm-dark">
+        <img src="images/The Consultation.jpg" alt="CPA consultation meeting">
+        <div class="image-band-overlay"></div>
+        <div class="image-band-content">
+            <div>
+                <h3>Every Client Gets Close Personal Attention</h3>
+                <p>We sit down with you to build a plan that fits your life &mdash; not the other way around.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about" class="section section-alt">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <div class="section-label">About the Firm</div>
+                    <h2 class="section-title">Syracuse's Go-To CPA Since 1984</h2>
+                    <div class="section-divider" style="margin-bottom: 24px;"></div>
+                    <p>Sandra Spencer earned her CPA license while working for an international public accounting firm in the 1970s. She took that big-firm expertise and used it to build something different &mdash; a local practice where every client gets the personal attention they deserve.</p>
+                    <p>Over four decades later, the firm has grown into a full-service accounting practice serving local, regional, and national clients. From individual tax returns to forensic fraud investigations, we bring the same meticulous approach to everything we do.</p>
+                    <p>What sets us apart is simple: when you work with us, you're not a file number. You sit down with the same experienced professionals year after year &mdash; people who know your business, understand your goals, and genuinely care about getting things right.</p>
+                </div>
+                <div class="about-image img-cover wm-light">
+                    <img src="images/CPA Workspace.jpg" alt="Sandra Spencer CPA workspace" onerror="this.style.display='none'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TEAM ==================== -->
+    <section id="team" class="section">
+        <div class="container">
+            <div class="section-header" style="text-align: center;">
+                <div class="section-label">Our Team</div>
+                <h2 class="section-title">Meet Your Financial Team</h2>
+                <div class="section-divider" style="margin: 0 auto;"></div>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-photo">
+                        <img src="images/team-1.jpg" alt="Sandra Spencer, CPA" onerror="this.style.display='none'">
+                        <span class="team-initials">SS</span>
+                    </div>
+                    <div class="team-info">
+                        <h3>Sandra Spencer, CPA</h3>
+                        <div class="team-title">Founder &amp; Owner</div>
+                        <p>Sandra founded the practice in 1984 after earning her CPA license at an international public accounting firm. With over four decades of experience, she specializes in tax accounting, fraud investigations, business development, and financial analysis.</p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-photo" style="background: linear-gradient(135deg, var(--primary-light), #4a7cb5);">
+                        <img src="images/team-2.jpg" alt="Shaun Fahey, CPA" onerror="this.style.display='none'">
+                        <span class="team-initials">SF</span>
+                    </div>
+                    <div class="team-info">
+                        <h3>Shaun Fahey, CPA</h3>
+                        <div class="team-title">Senior Accountant</div>
+                        <p>Shaun brings deep technical expertise and a Le Moyne College MBA to the team. He handles complex tax situations and accounting services with the same personal approach that defines the firm.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== HOW IT WORKS ==================== -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-header" style="text-align: center;">
+                <div class="section-label">How It Works</div>
+                <h2 class="section-title">Getting Started Is Simple</h2>
+                <div class="section-divider" style="margin: 0 auto;"></div>
+                <p class="section-subtitle" style="margin-left: auto; margin-right: auto;">No commitment, no pressure. Just a straightforward process built around you.</p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="process-number">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                    </div>
+                    <h4>Free Consultation</h4>
+                    <p>Give us a call or fill out the form. We'll sit down with you to understand your situation, your goals, and what you need help with.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                    </div>
+                    <h4>Financial Review</h4>
+                    <p>We take a thorough look at your books, returns, and financial picture to identify opportunities and flag any issues.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+                    </div>
+                    <h4>Custom Strategy</h4>
+                    <p>We build a personalized plan around your needs &mdash; whether that's tax prep, forensic services, bookkeeping, or all of the above.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <h4>Ongoing Support</h4>
+                    <p>We're here year-round, not just during tax season. Questions come up &mdash; we're always just a phone call away.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section class="cta-section">
+        <div class="cta-bg"></div>
+        <div class="cta-overlay"></div>
+        <div class="container cta-content">
+            <h2>Tax Season Is Here. Let's Get Ahead of It.</h2>
+            <p>Schedule a free consultation and let Sandra Spencer CPA take the stress out of your finances. We'll handle the details &mdash; you focus on what matters.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-gold">Schedule a Consultation</a>
+                <a href="tel:3154450640" class="btn btn-outline-white">Call (315) 445-0640</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section id="testimonials" class="section section-dark testimonials-section">
+        <div class="testimonials-bg"></div>
+        <div class="container">
+            <div class="section-header" style="text-align: center;">
+                <div class="section-label">Testimonials</div>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="section-divider" style="margin: 0 auto;"></div>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">&ldquo;</div>
+                    <p>We've been with Sandra's team for years. They handle both our personal and business taxes and always find deductions we'd miss on our own. The whole team is thorough and genuinely cares about getting things right.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">MP</div>
+                        <div>
+                            <div class="testimonial-name">Mark P.</div>
+                            <div class="testimonial-role">Business Owner, Syracuse</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">&ldquo;</div>
+                    <p>I switched from a big firm because I wanted someone who actually knew my situation. Sandra and Shaun remember everything about my business and my family &mdash; I never have to repeat myself year after year.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar" style="background: var(--gold);">JW</div>
+                        <div>
+                            <div class="testimonial-name">Janet W.</div>
+                            <div class="testimonial-role">Individual Client, DeWitt</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">&ldquo;</div>
+                    <p>When we needed forensic accounting for a dispute, Sandra's team was incredible. They broke down incredibly complex financial data into something our attorneys could actually use. Superior service and knowledge.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar" style="background: #4a7cb5;">RD</div>
+                        <div>
+                            <div class="testimonial-name">Richard D.</div>
+                            <div class="testimonial-role">Attorney, Syracuse</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div>
+                    <div class="img-cover wm-light" style="border-radius: var(--radius); overflow: hidden; height: 180px; margin-bottom: 28px;">
+                        <img src="images/Office Overhead.jpg" alt="Organized accounting workspace" style="width: 100%; height: 100%; object-fit: cover; object-position: center 30%;">
+                    </div>
+                    <div class="section-label">Get in Touch</div>
+                    <h2 class="section-title">Let's Start a Conversation</h2>
+                    <div class="section-divider" style="margin-bottom: 24px;"></div>
+                    <p style="color: var(--text-light); line-height: 1.7; margin-bottom: 32px;">Whether you have a quick question or need comprehensive financial guidance, our team is ready to help. Reach out today for a free initial consultation.</p>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <div class="contact-label">Phone</div>
+                            <div class="contact-value"><a href="tel:3154450640">(315) 445-0640</a></div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        </div>
+                        <div>
+                            <div class="contact-label">Email</div>
+                            <div class="contact-value"><a href="mailto:info@sandraspencercpa.com">info@sandraspencercpa.com</a></div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        </div>
+                        <div>
+                            <div class="contact-label">Office</div>
+                            <div class="contact-value">6564 Ridings Rd<br>Syracuse, NY 13206</div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <div>
+                            <div class="contact-label">Hours</div>
+                            <div class="contact-value">Mon &ndash; Fri: 9:00 AM &ndash; 5:00 PM<br><span style="font-size:13px; color: var(--text-lighter);">Extended hours during tax season</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="contact-form">
+                    <h3>Request a Free Consultation</h3>
+                    <p class="form-subtitle">We'll get back to you within 1 business day.</p>
+
+                    <form action="#" method="POST">
+                        <div class="form-row">
+                            <input type="text" name="first_name" placeholder="First Name" required class="form-input">
+                            <input type="text" name="last_name" placeholder="Last Name" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email Address" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Phone Number" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <select name="service" class="form-input">
+                                <option value="">What can we help with?</option>
+                                <option value="tax-individual">Individual Tax Preparation</option>
+                                <option value="tax-business">Business Tax Services</option>
+                                <option value="bookkeeping">Bookkeeping &amp; Payroll</option>
+                                <option value="forensic">Forensic Accounting</option>
+                                <option value="valuation">Business Valuation</option>
+                                <option value="estate">Estate &amp; Trust Services</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Tell us about your situation..." class="form-input"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;">
+                            Request Consultation
+                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">Sandra Spencer CPA</div>
+                    <p class="footer-desc">Trusted Financial Partners Since 1984. A full-service CPA firm providing tax, accounting, forensic, and consulting services to individuals and businesses throughout Syracuse and Central New York.</p>
+                </div>
+                <div>
+                    <div class="footer-heading">Quick Links</div>
+                    <ul class="footer-links">
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-heading">Contact Us</div>
+                    <ul class="footer-links">
+                        <li>6564 Ridings Rd</li>
+                        <li>Syracuse, NY 13206</li>
+                        <li><a href="tel:3154450640">(315) 445-0640</a></li>
+                        <li><a href="mailto:info@sandraspencercpa.com">info@sandraspencercpa.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Sandra Spencer CPA PLLC. All rights reserved.</span>
+                <a href="https://zaffre.website" target="_blank">Website by Zaffre</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MINIMAL JS ==================== -->
+    <script>
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        });
+        document.querySelectorAll('#mobileMenu a').forEach(function(link) {
+            link.addEventListener('click', function() {
+                document.getElementById('mobileMenu').classList.remove('open');
+            });
+        });
+        window.addEventListener('scroll', function() {
+            document.getElementById('header').classList.toggle('scrolled', window.scrollY > 10);
+        });
+    </script>
+
+</body>
+</html>
